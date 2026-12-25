@@ -68,25 +68,21 @@ layout: default
   
   {% endif %}
 
-<!-- Left gallery: artwork 1 to 4 -->
+<!-- LEFT SIDE: Images 1-4 -->
 <div class="side-gallery gallery-left">
   {% for i in (1..4) %}
     {% capture image_path %}/assets/images/art{{ i }}.jpg{% endcapture %}
-    <img
-      src="{{ image_path | relative_url }}"
-      alt="Artwork {{ i }}"
-      loading="lazy">
+    <img src="{{ image_path | relative_url }}"
+         alt="Artwork {{ i }}">
   {% endfor %}
 </div>
 
-<!-- Right gallery: artwork 5 to 8 -->
+<!-- RIGHT SIDE: Images 5-8 -->
 <div class="side-gallery gallery-right">
   {% for i in (5..8) %}
     {% capture image_path %}/assets/images/art{{ i }}.jpg{% endcapture %}
-    <img
-      src="{{ image_path | relative_url }}"
-      alt="Artwork {{ i }}"
-      loading="lazy">
+    <img src="{{ image_path | relative_url }}"
+         alt="Artwork {{ i }}">
   {% endfor %}
 </div>
 
