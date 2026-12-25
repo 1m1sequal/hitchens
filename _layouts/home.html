@@ -70,11 +70,12 @@ layout: default
 
 <div class="side-gallery">
   {% for i in (1..8) %}
+    {% capture image_path %}/assets/images/art{{ i }}.jpg{% endcapture %}
     <img
-      src="{{ '/assets/images/art' | relative_url }}{{ i }}.jpg"
+      src="{{ image_path | relative_url }}"
       alt="Artwork {{ i }}"
       loading="lazy">
   {% endfor %}
-</div>  
+</div>
 
 </main>
