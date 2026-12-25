@@ -67,6 +67,14 @@ layout: default
     </ul>
   
   {% endif %}
-    
+
+<div class="side-gallery">
+  {% for i in (1..8) %}
+    <img
+      src="{{ '/assets/images/art' | relative_url }}{{ i }}.jpg"
+      alt="Artwork {{ i }}"
+      loading="lazy">
+  {% endfor %}
+</div>  
 
 </main>
