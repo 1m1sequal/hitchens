@@ -17,7 +17,7 @@ $asset_url: '{{ '/assets' | absolute_url }}';
   "post-list",
   "article",
   "footnotes",
-  "search"
+  "search";
 
 .side-gallery {
     position: relative;
@@ -42,4 +42,3 @@ $asset_url: '{{ '/assets' | absolute_url }}';
         margin: 40px auto;
     }
 }
-;
